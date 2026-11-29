@@ -212,6 +212,12 @@ jam:'<rect x="30" y="34" width="40" height="50" rx="6" fill="#DC2626"/><rect x="
 jet:'<path d="M14 54 86 46 90 50 86 54Z" fill="#94A3B8"/><path d="M46 50 30 22H38L60 50Z" fill="#64748B"/><path d="M46 52 30 80H38L60 52Z" fill="#64748B"/><path d="M14 54 10 40H16L22 52Z" fill="#475569"/><circle cx="76" cy="50" r="2" fill="#E0F2FE" stroke="none"/>',
 juice:'<rect x="30" y="30" width="40" height="56" rx="4" fill="#FB923C"/><path d="M30 42h40" stroke="#FDBA74" stroke-width="3"/><circle cx="50" cy="62" r="10" fill="#FDE047"/><path d="M58 30 62 12h6" fill="none" stroke="#94A3B8" stroke-width="4"/>',
 yarn:'<circle cx="48" cy="54" r="28" fill="#A855F7"/><path d="M26 44q22-10 44 6M24 58q24-12 48 4M30 72q20-10 38-2" fill="none" stroke="#7E22CE" stroke-width="3"/><path d="M74 66q10 6 16 18" fill="none" stroke="#A855F7" stroke-width="4"/>',
-yogurt:'<path d="M28 36H72L66 84H34Z" fill="#F8FAFC"/><rect x="24" y="28" width="52" height="10" rx="3" fill="#FDE047"/><circle cx="50" cy="60" r="8" fill="#FDE047"/>'
+yogurt:'<path d="M28 36H72L66 84H34Z" fill="#F8FAFC"/><rect x="24" y="28" width="52" height="10" rx="3" fill="#FDE047"/><circle cx="50" cy="60" r="8" fill="#FDE047"/>',
+/* 2단계 19묶음 그림(2026-11-28, 직접 그림) */
+alligator:'<path d="M8 56Q30 40 70 44L92 40 88 50 92 56 70 58Q40 66 8 56Z" fill="#16A34A"/><circle cx="66" cy="44" r="3" fill="#F8FAFC"/><circle cx="66" cy="44" r="1.5" fill="#334155" stroke="none"/><path d="M72 52 76 50 80 52 84 50 88 52" fill="none" stroke="#F8FAFC" stroke-width="2"/><path d="M24 60v10M44 62v10" stroke="#15803D" stroke-width="5"/>',
+elephant:'<ellipse cx="44" cy="56" rx="28" ry="20" fill="#94A3B8"/><circle cx="72" cy="44" r="14" fill="#94A3B8"/><path d="M82 50Q90 66 82 82" fill="none" stroke="#94A3B8" stroke-width="7" stroke-linecap="round"/><ellipse cx="64" cy="44" rx="8" ry="11" fill="#CBD5E1"/><circle cx="76" cy="40" r="2.5" fill="#334155" stroke="none"/><path d="M28 72v14M50 74v12" stroke="#94A3B8" stroke-width="8"/>',
+igloo:'<path d="M14 78Q14 30 50 30Q86 30 86 78Z" fill="#E0F2FE"/><path d="M38 78Q38 60 50 60Q62 60 62 78Z" fill="#475569"/><path d="M20 62h60M16 72h22M62 72h22M30 46h40M50 30v16M34 46v16M66 46v16" fill="none" stroke="#93C5FD" stroke-width="2"/>',
+ink:'<path d="M34 40h32l6 10v34H28V50Z" fill="#1E3A8A"/><rect x="40" y="26" width="20" height="14" rx="2" fill="#334155"/><rect x="34" y="58" width="32" height="14" rx="2" fill="#F8FAFC"/><path d="M50 84q-4 6 0 10q4-4 0-10" fill="#1E3A8A"/>',
+potato:'<ellipse cx="50" cy="54" rx="34" ry="20" transform="rotate(-15 50 54)" fill="#9A3412"/><ellipse cx="50" cy="54" rx="26" ry="13" transform="rotate(-15 50 54)" fill="#F59E0B"/><path d="M40 30q4-8 10-2M56 26q4-8 10 0" fill="none" stroke="#FCA5A5" stroke-width="3"/>'
 };
 return SP})();
