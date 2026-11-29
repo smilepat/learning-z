@@ -72,3 +72,4 @@
 - 2026-11-28 2단계 16묶음(1-1 10권): S01 2권(mo-in-box, tuk-bee), S02 3권(sam-box-g, sam-box-r, sam-box-l: 소리 글자 g, r, l 추가), 시리즈 밖 5권(아시아 2권: hot-pot, my-kitchen). S02 1-1·1-2 소리 글자는 지금까지 b, m, s, t, p, d, c, f, h, n, g, r, l.
 - 2026-11-28 2단계 17묶음(1-1 10권): S01 1권(tuk-hat), S02 3권(sam-box-w, sam-box-k, sam-box-v: 소리 글자 w, k, v), 시리즈 밖 6권(아시아 2권: buns-breakfast, kites-park). S02 1-1·1-2 소리 글자는 지금까지 16개.
 - 2026-11-28 2단계 18묶음(1-1 10권): S01 1권(mo-sun), S02 3권(sam-box-j, sam-box-y, sam-box-u: 소리 글자 j, y와 첫 단모음 u), 시리즈 밖 6권(아시아 2권: fan-me, red-envelope).
+- 2026-11-28 2단계 19묶음(1-1 10권): S01 1권(tuk-mo-out), S02 3권(sam-box-a, sam-box-e, sam-box-i: 첫 단모음 a, e, i), 시리즈 밖 6권(아시아 3권: sweet-potato, grandma-dance, fast-train).
