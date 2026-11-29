@@ -279,6 +279,11 @@ kimbap:'<circle cx="30" cy="50" r="18" fill="#14532D"/><circle cx="30" cy="50" r
 foot:'<path d="M34 20q16-4 20 14l4 30q24 4 30 14q2 10-12 10H34q-10 0-10-12Z" fill="#FCD9B6"/><circle cx="80" cy="72" r="0" fill="none"/>',
 log:'<rect x="14" y="36" width="70" height="30" rx="15" fill="#92400E"/><ellipse cx="80" cy="51" rx="10" ry="15" fill="#D97706"/><ellipse cx="80" cy="51" rx="5" ry="8" fill="none" stroke="#92400E" stroke-width="2"/><path d="M26 44h30M30 58h36" stroke="#78350F" stroke-width="2"/>',
 /* 2단계 26묶음 그림 추가: table */
-table:'<rect x="10" y="34" width="80" height="12" rx="3" fill="#B45309"/><path d="M18 46v40M82 46v40M30 46v30M70 46v30" stroke="#92400E" stroke-width="6"/>'
+table:'<rect x="10" y="34" width="80" height="12" rx="3" fill="#B45309"/><path d="M18 46v40M82 46v40M30 46v30M70 46v30" stroke="#92400E" stroke-width="6"/>',
+/* 2단계 31묶음 그림(2026-11-28, 직접 그림) */
+light:'<rect x="36" y="8" width="28" height="70" rx="8" fill="#334155"/><circle cx="50" cy="22" r="8" fill="#EF4444"/><circle cx="50" cy="43" r="8" fill="#FACC15"/><circle cx="50" cy="64" r="8" fill="#22C55E"/><rect x="46" y="78" width="8" height="16" fill="#64748B"/>',
+popcorn:'<path d="M28 44h44l-6 46H34Z" fill="#F8FAFC"/><path d="M34 44v46M46 44v46M58 44v46" stroke="#EF4444" stroke-width="5"/><circle cx="34" cy="38" r="9" fill="#FEF9C3"/><circle cx="50" cy="32" r="10" fill="#FEF3C7"/><circle cx="66" cy="38" r="9" fill="#FEF9C3"/><circle cx="42" cy="24" r="8" fill="#FEF3C7"/><circle cx="58" cy="22" r="8" fill="#FEF9C3"/>',
+lid:'<ellipse cx="50" cy="62" rx="38" ry="12" fill="#94A3B8"/><path d="M14 60q36-30 72 0" fill="#CBD5E1"/><rect x="42" y="32" width="16" height="10" rx="4" fill="#475569"/>',
+coat:'<path d="M32 12 50 22 68 12 88 28 82 50 74 44V90H26V44L18 50 12 28Z" fill="#B91C1C"/><path d="M50 22v68" stroke="#7F1D1D" stroke-width="3"/><circle cx="44" cy="40" r="2.5" fill="#FDE68A" stroke="none"/><circle cx="44" cy="56" r="2.5" fill="#FDE68A" stroke="none"/><circle cx="44" cy="72" r="2.5" fill="#FDE68A" stroke="none"/>'
 };
 return SP})();
