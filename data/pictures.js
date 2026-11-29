@@ -261,6 +261,18 @@ jug:'<path d="M30 24h36l4 10v44q0 8-8 8H34q-8 0-8-8V34Z" fill="#60A5FA"/><path d
 jacket:'<path d="M34 14 50 22 66 14 88 30 80 46 72 40V88H28V40L20 46 12 30Z" fill="#F97316"/><path d="M50 22v66" stroke="#334155" stroke-width="3"/><circle cx="44" cy="44" r="2" fill="#334155" stroke="none"/><circle cx="44" cy="60" r="2" fill="#334155" stroke="none"/>',
 jar:'<rect x="30" y="14" width="40" height="12" rx="3" fill="#EF4444"/><path d="M28 30h44v52q0 8-8 8H36q-8 0-8-8Z" fill="#E0F2FE"/><path d="M30 50h40v32q0 6-6 6H36q-6 0-6-6Z" fill="#A855F7"/>',
 plane:'<path d="M10 54 86 40q8-2 8 4t-8 6L10 58Z" fill="#E2E8F0"/><path d="M44 48 30 20h10l22 26ZM48 54 36 82h10l20-30Z" fill="#60A5FA"/><path d="M14 54 8 40h6l8 12Z" fill="#60A5FA"/>',
-cloud:'<path d="M22 70h58a14 14 0 0 0 0-28a20 20 0 0 0-36-10a16 16 0 0 0-22 16a12 12 0 0 0 0 22Z" fill="#F8FAFC"/><path d="M22 70h58a14 14 0 0 0 0-28a20 20 0 0 0-36-10a16 16 0 0 0-22 16a12 12 0 0 0 0 22Z" fill="none" stroke="#94A3B8" stroke-width="3"/>'
+cloud:'<path d="M22 70h58a14 14 0 0 0 0-28a20 20 0 0 0-36-10a16 16 0 0 0-22 16a12 12 0 0 0 0 22Z" fill="#F8FAFC"/><path d="M22 70h58a14 14 0 0 0 0-28a20 20 0 0 0-36-10a16 16 0 0 0-22 16a12 12 0 0 0 0 22Z" fill="none" stroke="#94A3B8" stroke-width="3"/>',
+/* 2단계 25묶음 그림(2026-11-28, 직접 그림) */
+persimmon:'<ellipse cx="50" cy="58" rx="32" ry="26" fill="#F97316"/><path d="M34 34q16 10 32 0q-6 10-16 8q-10 2-16-8Z" fill="#16A34A"/><path d="M50 32v-12" stroke="#713F12" stroke-width="4" stroke-linecap="round"/><path d="M30 54q4-10 12-12" fill="none" stroke="#FED7AA" stroke-width="4" stroke-linecap="round"/>',
+corn:'<ellipse cx="50" cy="48" rx="16" ry="34" fill="#FACC15"/><path d="M38 30h24M36 42h28M36 54h28M38 66h24M44 16v62M56 16v62" stroke="#EAB308" stroke-width="2"/><path d="M50 92q-24-10-26-40q14 16 26 20ZM50 92q24-10 26-40q-14 16-26 20Z" fill="#22C55E"/>',
+balloon:'<ellipse cx="50" cy="40" rx="24" ry="30" fill="#EF4444"/><path d="M46 70h8l-4 6Z" fill="#B91C1C"/><path d="M50 76q-8 8 0 14t0 8" fill="none" stroke="#334155" stroke-width="2"/><ellipse cx="40" cy="28" rx="5" ry="9" fill="#FCA5A5"/>',
+fridge:'<rect x="24" y="8" width="52" height="84" rx="6" fill="#E2E8F0"/><path d="M24 38h52" stroke="#94A3B8" stroke-width="3"/><path d="M66 18v12M66 46v18" stroke="#64748B" stroke-width="4" stroke-linecap="round"/>',
+violin:'<path d="M40 46q-12 0-12 14q0 8 8 10q-8 2-8 10q0 12 22 12t22-12q0-8-8-10q8-2 8-10q0-14-12-14Z" fill="#B45309"/><rect x="47" y="8" width="6" height="40" fill="#78350F"/><path d="M44 58h12M44 74h12" stroke="#334155" stroke-width="2"/><path d="M48 50v40M52 50v40" stroke="#FDE68A" stroke-width="1"/>',
+yak:'<ellipse cx="46" cy="56" rx="30" ry="20" fill="#44403C"/><path d="M20 64v16M64 64v16" stroke="#292524" stroke-width="7"/><ellipse cx="80" cy="48" rx="13" ry="12" fill="#44403C"/><path d="M72 40q-6-12 2-16M88 40q6-12-2-16" fill="none" stroke="#E7E5E4" stroke-width="4" stroke-linecap="round"/><circle cx="84" cy="46" r="2" fill="#F8FAFC" stroke="none"/><path d="M18 70q14 6 50 0" fill="none" stroke="#292524" stroke-width="4"/>',
+yoyo:'<circle cx="50" cy="64" r="24" fill="#3B82F6"/><circle cx="50" cy="64" r="8" fill="#BFDBFE"/><path d="M50 40V6" stroke="#334155" stroke-width="2"/><circle cx="50" cy="8" r="4" fill="none" stroke="#334155" stroke-width="2"/>',
+zero:'<ellipse cx="50" cy="50" rx="22" ry="34" fill="none" stroke="#7C3AED" stroke-width="12"/>',
+zigzag:'<path d="M10 70 26 30 42 70 58 30 74 70 90 30" fill="none" stroke="#EA580C" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>',
+/* 2단계 25묶음 그림 추가: yam(검수 지적, potato 그림은 p 소리라 바꿈) */
+yam:'<path d="M14 58Q20 34 50 36Q80 36 88 52Q90 66 64 70Q34 76 14 58Z" fill="#9F1239"/><path d="M26 52q10-6 22-4M58 46q10 0 18 6" fill="none" stroke="#FDA4AF" stroke-width="3" stroke-linecap="round"/><path d="M88 52q6-2 8-8M14 58q-6 2-8 8" stroke="#713F12" stroke-width="3" stroke-linecap="round"/>'
 };
 return SP})();
