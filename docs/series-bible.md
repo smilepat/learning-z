@@ -77,3 +77,4 @@
 - 2026-11-28 2단계 21묶음(1-2 10권): S01 1권(mo-up-high), S02 3권(sam-box-x: 끝소리 x, sam-bigbox-m, sam-bigbox-b: 1-2 복습형 "Sam's Big Box of _", 물건 4개), 시리즈 밖 6권(아시아 2권: ping-pong, panda-bamboo).
 - 2026-11-28 2단계 22묶음(1-2 10권): S01 1권(tuk-leaf), S02 3권(sam-bigbox-s, sam-bigbox-t, sam-bigbox-p), 시리즈 밖 6권(아시아 2권: lion-dance, dad-scooter).
 - 2026-11-28 2단계 23묶음(1-2 10권): S01 1권(mo-fish), S02 3권(sam-bigbox-g, sam-bigbox-r, sam-bigbox-l), 시리즈 밖 6권(아시아 2권: shoes-off, rice-leaf).
+- 2026-11-28 2단계 24묶음(1-2 10권): S01 1권(tuk-sock), S02 3권(sam-bigbox-w, sam-bigbox-k, sam-bigbox-j), 시리즈 밖 6권(아시아 2권: durian, snow-monkeys).
