@@ -83,3 +83,4 @@
 - 2026-11-28 2단계 27묶음(1-3 9권): S01 1권(mo-snow), S02 1권(ted-pens: Ted, 단모음 e), 시리즈 밖 7권(아시아 2권: feed-fish, ten-dumplings). 파닉스 P2 2권(ted-pens: e, tim-wig: i).
 - 2026-11-28 2단계 28묶음(1-3 9권): S01 1권(tuk-frog), 시리즈 밖 8권(아시아 2권: hot-soup, rice-field). 파닉스 P2 2권(hop-frog: o, dad-hat: a).
 - 2026-11-28 2단계 29묶음(1-3 10권): 시리즈 밖 10권(아시아 2권: dragon-boat, rice-cakes). 파닉스 P2 1권(ten-eggs: e).
+- 2026-11-28 2단계 30묶음(1-3 11권): S01 1권(mo-bed: Tuk과 Mo 함께), 시리즈 밖 10권(아시아 2권: ice-hot-day, moon-rabbit). 파닉스 P2 1권(bug-bus: u).
