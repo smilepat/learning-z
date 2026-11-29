@@ -74,3 +74,4 @@
 - 2026-11-28 2단계 18묶음(1-1 10권): S01 1권(mo-sun), S02 3권(sam-box-j, sam-box-y, sam-box-u: 소리 글자 j, y와 첫 단모음 u), 시리즈 밖 6권(아시아 2권: fan-me, red-envelope).
 - 2026-11-28 2단계 19묶음(1-1 10권): S01 1권(tuk-mo-out), S02 3권(sam-box-a, sam-box-e, sam-box-i: 첫 단모음 a, e, i), 시리즈 밖 6권(아시아 3권: sweet-potato, grandma-dance, fast-train).
 - 2026-11-28 2단계 20묶음(1-1 11권): S01 1권(mo-yarn), S02 3권(sam-box-o, sam-box-z, sam-box-q: 단모음 o, z, qu), 시리즈 밖 7권(아시아 2권: fried-rice, long-noodles). S02 첫소리 책은 1-1의 20자와 1-2의 c·d·f·h·n으로 25자가 됨. 남은 x는 끝소리(box, fox, six)라 1-2 이후에 둠.
+- 2026-11-28 2단계 21묶음(1-2 10권): S01 1권(mo-up-high), S02 3권(sam-box-x: 끝소리 x, sam-bigbox-m, sam-bigbox-b: 1-2 복습형 "Sam's Big Box of _", 물건 4개), 시리즈 밖 6권(아시아 2권: ping-pong, panda-bamboo).
