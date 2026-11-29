@@ -273,6 +273,12 @@ yoyo:'<circle cx="50" cy="64" r="24" fill="#3B82F6"/><circle cx="50" cy="64" r="
 zero:'<ellipse cx="50" cy="50" rx="22" ry="34" fill="none" stroke="#7C3AED" stroke-width="12"/>',
 zigzag:'<path d="M10 70 26 30 42 70 58 30 74 70 90 30" fill="none" stroke="#EA580C" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>',
 /* 2단계 25묶음 그림 추가: yam(검수 지적, potato 그림은 p 소리라 바꿈) */
-yam:'<path d="M14 58Q20 34 50 36Q80 36 88 52Q90 66 64 70Q34 76 14 58Z" fill="#9F1239"/><path d="M26 52q10-6 22-4M58 46q10 0 18 6" fill="none" stroke="#FDA4AF" stroke-width="3" stroke-linecap="round"/><path d="M88 52q6-2 8-8M14 58q-6 2-8 8" stroke="#713F12" stroke-width="3" stroke-linecap="round"/>'
+yam:'<path d="M14 58Q20 34 50 36Q80 36 88 52Q90 66 64 70Q34 76 14 58Z" fill="#9F1239"/><path d="M26 52q10-6 22-4M58 46q10 0 18 6" fill="none" stroke="#FDA4AF" stroke-width="3" stroke-linecap="round"/><path d="M88 52q6-2 8-8M14 58q-6 2-8 8" stroke="#713F12" stroke-width="3" stroke-linecap="round"/>',
+/* 2단계 26묶음 그림(2026-11-28, 직접 그림) */
+kimbap:'<circle cx="30" cy="50" r="18" fill="#14532D"/><circle cx="30" cy="50" r="13" fill="#F8FAFC"/><circle cx="30" cy="50" r="5" fill="#F97316"/><circle cx="27" cy="46" r="2.5" fill="#16A34A" stroke="none"/><circle cx="70" cy="50" r="18" fill="#14532D"/><circle cx="70" cy="50" r="13" fill="#F8FAFC"/><circle cx="70" cy="50" r="5" fill="#FACC15"/><circle cx="73" cy="54" r="2.5" fill="#16A34A" stroke="none"/>',
+foot:'<path d="M34 20q16-4 20 14l4 30q24 4 30 14q2 10-12 10H34q-10 0-10-12Z" fill="#FCD9B6"/><circle cx="80" cy="72" r="0" fill="none"/>',
+log:'<rect x="14" y="36" width="70" height="30" rx="15" fill="#92400E"/><ellipse cx="80" cy="51" rx="10" ry="15" fill="#D97706"/><ellipse cx="80" cy="51" rx="5" ry="8" fill="none" stroke="#92400E" stroke-width="2"/><path d="M26 44h30M30 58h36" stroke="#78350F" stroke-width="2"/>',
+/* 2단계 26묶음 그림 추가: table */
+table:'<rect x="10" y="34" width="80" height="12" rx="3" fill="#B45309"/><path d="M18 46v40M82 46v40M30 46v30M70 46v30" stroke="#92400E" stroke-width="6"/>'
 };
 return SP})();
