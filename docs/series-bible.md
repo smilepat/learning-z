@@ -81,3 +81,4 @@
 - 2026-11-28 2단계 25묶음(1-2 11권): S01 1권(mo-mouse), S02 3권(sam-bigbox-v, sam-bigbox-y, sam-bigbox-z), 시리즈 밖 7권(아시아 2권: persimmon, night-market). 1-2 "Sam's Big Box" 복습형으로 자음 14자(m b s t p g r l w k j v y z)를 다룸. 1-2 시범본의 d c f h n, x 끝소리와 합쳐 1-2에서 q 빼고 자음 모두.
 - 2026-11-28 2단계 26묶음(1-3 10권): S01 1권(tuk-bath), 시리즈 밖 9권(아시아 2권: kimbap-park, new-year-clean). 파닉스 P2 2권(dog-log: 단모음 o, bug-cup: 단모음 u).
 - 2026-11-28 2단계 27묶음(1-3 9권): S01 1권(mo-snow), S02 1권(ted-pens: Ted, 단모음 e), 시리즈 밖 7권(아시아 2권: feed-fish, ten-dumplings). 파닉스 P2 2권(ted-pens: e, tim-wig: i).
+- 2026-11-28 2단계 28묶음(1-3 9권): S01 1권(tuk-frog), 시리즈 밖 8권(아시아 2권: hot-soup, rice-field). 파닉스 P2 2권(hop-frog: o, dad-hat: a).
