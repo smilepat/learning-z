@@ -691,7 +691,41 @@ const BOOKS=[
 {id:'sam-box-v',art:1,step:1,lv:'1-1',track:'phonics',ph:'P1',topic:'Me & My Family',region:'global',series:'S02',title:'Sam\'s Box of V',type:'Phonics book',cover:['sam','box'],newWords:['van','vase','vest','very'],
  focus:{label:'v sound',letter:'v',words:['van','vase','vest','very']},
  pages:[['Sam has a box.',['sam','box']],['Sam sees a van.',['van']],['Sam sees a vase.',['vase']],['Sam sees a vest.',['vest']],['Very good, Sam!',['sam']]],
- quiz:[{q:'What does Sam have?',o:['A box','A cup','A bag'],a:0,s:'detail',p:1},{q:'What does Sam see first?',o:['A van','A vase','A vest'],a:0,s:'seq',p:2},{q:'What does "vest" mean?',w:'vest',o:['a top with no sleeves','a kind of hat','a big box'],a:0,s:'vocab',p:4},{q:'What does Sam see right after the van?',o:['A vase','A vest','A box'],a:0,s:'seq',p:3},{q:'Van, vase, and vest start with the same sound. What letter is it?',o:['v','b','f'],a:0,s:'main',p:2}]}
+ quiz:[{q:'What does Sam have?',o:['A box','A cup','A bag'],a:0,s:'detail',p:1},{q:'What does Sam see first?',o:['A van','A vase','A vest'],a:0,s:'seq',p:2},{q:'What does "vest" mean?',w:'vest',o:['a top with no sleeves','a kind of hat','a big box'],a:0,s:'vocab',p:4},{q:'What does Sam see right after the van?',o:['A vase','A vest','A box'],a:0,s:'seq',p:3},{q:'Van, vase, and vest start with the same sound. What letter is it?',o:['v','b','f'],a:0,s:'main',p:2}]},
+/* v0.9 2단계 18묶음(2026-11-28): 레벨 1-1 10권. 에이전트가 새로 쓴 글, AI 초안. 7절 규칙 적용 */
+{id:'mo-sun',art:1,step:1,lv:'1-1',track:'listen',topic:'Animals',region:'global',series:'S01',title:'Mo in the Sun',type:'Picture book',cover:['mo','sun'],newWords:[],
+ pages:[['The sun is up.',['sun']],['Mo sits in the sun.',['mo','sun']],['Mo naps.',['mo']],['The sun goes down.',['sun']],['Mo goes in.',['mo','home']]],
+ quiz:[{q:'Where does Mo sit?',o:['In the sun','In the box','In the tree'],a:0,s:'detail',p:2},{q:'What does Mo do in the sun?',o:['Mo naps.','Mo eats.','Mo runs.'],a:0,s:'detail',p:3},{q:'What does "down" mean?',w:'down',o:['to a lower place','to a higher place','into a box'],a:0,s:'vocab',p:4},{q:'What happens right after Mo naps?',o:['The sun goes down.','Mo eats a fish.','Tuk runs in.'],a:0,s:'seq',p:4},{q:'What does Mo do at the end?',o:['Mo goes in.','Mo goes out.','Mo goes up.'],a:0,s:'detail',p:5}]},
+{id:'fan-me',art:1,step:1,lv:'1-1',track:'listen',topic:'Nature & Weather',region:'asia',title:'A Fan for Me',type:'Picture book',cover:['grandma','fan'],newWords:['grandma','fan'],
+ pages:[['It is hot.',['sun']],['Grandma has a fan.',['grandma','fan']],['She gives me a fan.',['grandma','fan','kid']],['We are not hot.',['grandma','kid']],['Thank you, Grandma!',['kid','grandma']]],
+ quiz:[{q:'What is the day like?',o:['Hot','Cold','Wet'],a:0,s:'detail',p:1},{q:'Who has a fan?',o:['Grandma','Mom','Dad'],a:0,s:'detail',p:2},{q:'What does "fan" mean?',w:'fan',o:['a thing that moves air','a thing that cooks food','a thing that plays music'],a:0,s:'vocab',p:2},{q:'What does Grandma give me?',o:['A fan','A cake','A hat'],a:0,s:'detail',p:3},{q:'What do I say at the end?',o:['Thank you, Grandma!','Good night, Grandma!','Bye, Grandma!'],a:0,s:'detail',p:5}]},
+{id:'red-envelope',art:1,step:1,lv:'1-1',track:'listen',topic:'Me & My Family',region:'asia',title:'A Red Envelope',type:'Picture book',cover:['grandma','envelope'],newWords:['grandma','envelope'],
+ pages:[['Grandma has a red envelope.',['grandma','envelope']],['It is for me!',['envelope','kid']],['I say thank you.',['kid']],['Grandma hugs me.',['grandma','kid']],['I am happy!',['kid']]],
+ quiz:[{q:'What color is the envelope?',o:['Red','Blue','Green'],a:0,s:'detail',p:1},{q:'Who is the envelope for?',o:['For me','For Mom','For Dad'],a:0,s:'detail',p:2},{q:'What do I say?',o:['Thank you.','Good night.','Bye.'],a:0,s:'detail',p:3},{q:'What does "hugs" mean?',w:'hugs',o:['holds someone close','runs away fast','eats a big cake'],a:0,s:'vocab',p:4},{q:'How do I feel?',o:['Happy','Sad','Scared'],a:0,s:'detail',p:5}]},
+{id:'make-cake',art:1,step:1,lv:'1-1',track:'listen',topic:'Food',region:'global',title:'We Make a Cake',type:'Picture book',cover:['cake','mom'],newWords:[],
+ pages:[['We make a cake.',['mom','kid','cake']],['I help Mom.',['kid','mom']],['The cake is big.',['cake']],['We eat the cake.',['mom','kid','cake']],['Yum, yum!',['kid']]],
+ quiz:[{q:'What do we make?',o:['A cake','A hat','A box'],a:0,s:'detail',p:1},{q:'Who do I help?',o:['Mom','Dad','Grandma'],a:0,s:'detail',p:2},{q:'What does "help" mean?',w:'help',o:['to do work with someone','to run away from someone','to sleep next to someone'],a:0,s:'vocab',p:2},{q:'What is the cake like?',o:['It is big.','It is little.','It is blue.'],a:0,s:'detail',p:3},{q:'What do we do with the cake?',o:['We eat it.','We sell it.','We hide it.'],a:0,s:'detail',p:4}]},
+{id:'bug-hat',art:1,step:1,lv:'1-1',track:'listen',topic:'Animals',region:'global',title:'A Bug on My Hat',type:'Picture book',cover:['bug','hat'],newWords:['bye'],
+ pages:[['I have a hat.',['kid','hat']],['A bug is on it!',['bug','hat']],['It is a red bug.',['bug']],['It goes up.',['bug']],['Bye, bug!',['kid','bug']]],
+ quiz:[{q:'What do I have?',o:['A hat','A cup','A box'],a:0,s:'detail',p:1},{q:'What is on my hat?',o:['A bug','A cat','A ball'],a:0,s:'detail',p:2},{q:'What color is the bug?',o:['Red','Blue','Green'],a:0,s:'detail',p:3},{q:'What does "up" mean?',w:'up',o:['to a higher place','to a lower place','into a box'],a:0,s:'vocab',p:4},{q:'What do I say at the end?',o:['Bye, bug!','Hi, Mom!','Good night!'],a:0,s:'detail',p:5}]},
+{id:'hello-sun',art:1,step:1,lv:'1-1',track:'pattern',topic:'Me & My Family',region:'global',title:'Hello, Sun!',type:'Pattern book',cover:['sun','kid'],newWords:['hello'],
+ pages:[['Hello, sun!',['sun']],['Hello, tree!',['tree']],['Hello, bird!',['bird']],['Hello, dog!',['dog']],['Hello, Mom!',['mom']],['Hello, my school!',['school']],['I say hello to you!',['kid']]],
+ quiz:[{q:'What do I say hello to first?',o:['The sun','The tree','The dog'],a:0,s:'seq',p:1},{q:'Who do I say hello to right after the tree?',o:['The bird','The dog','Mom'],a:0,s:'seq',p:3},{q:'What does "hello" mean?',w:'hello',o:['a word you say when you meet someone','a word you say when you go to sleep','a word you say when you are sad'],a:0,s:'vocab',p:1},{q:'Which place do I say hello to?',o:['A school','A shop','A farm'],a:0,s:'detail',p:6},{q:'What is this book about?',o:['Saying hello','Going to sleep','Eating lunch'],a:0,s:'main',p:1}]},
+{id:'where-bug',art:1,step:1,lv:'1-1',track:'pattern',topic:'Animals',region:'global',title:'Where Is the Bug?',type:'Pattern book',cover:['bug','box'],newWords:['nose'],
+ pages:[['Where is the bug?',['bug']],['On the cup!',['bug','cup']],['In the box!',['bug','box']],['Under the bed!',['bug','bed']],['On my nose!',['bug','nose']]],
+ quiz:[{q:'Where is the bug first?',o:['On the cup','In the box','Under the bed'],a:0,s:'seq',p:2},{q:'Where is the bug right after the cup?',o:['In the box','On my nose','Under the bed'],a:0,s:'seq',p:3},{q:'What does "under" mean?',w:'under',o:['below something','on top of something','far away'],a:0,s:'vocab',p:4},{q:'Where is the bug at the end?',o:['On my nose','On my hand','On my head'],a:0,s:'detail',p:5},{q:'What is this book about?',o:['Where a bug is','What a bug eats','How a bug sleeps'],a:0,s:'main',p:1}]},
+{id:'sam-box-j',art:1,step:1,lv:'1-1',track:'phonics',ph:'P1',topic:'Me & My Family',region:'global',series:'S02',title:'Sam\'s Box of J',type:'Phonics book',cover:['sam','box'],newWords:['jet','juice'],
+ focus:{label:'j sound',letter:'j',words:['jam','jet','juice','jumps']},
+ pages:[['Sam has a box.',['sam','box']],['Sam sees jam.',['jam']],['Sam sees a jet.',['jet']],['Sam sees juice.',['juice']],['Sam jumps!',['sam']]],
+ quiz:[{q:'What does Sam have?',o:['A box','A pen','A cup'],a:0,s:'detail',p:1},{q:'What does Sam see first?',o:['Jam','A jet','Juice'],a:0,s:'seq',p:2},{q:'What does "jet" mean?',w:'jet',o:['a fast plane','a kind of jam','a big bus'],a:0,s:'vocab',p:3},{q:'What does Sam do at the end?',o:['He jumps.','He naps.','He eats.'],a:0,s:'detail',p:5},{q:'Jam, jet, and juice start with the same sound. What letter is it?',o:['j','g','s'],a:0,s:'main',p:2}]},
+{id:'sam-box-y',art:1,step:1,lv:'1-1',track:'phonics',ph:'P1',topic:'Me & My Family',region:'global',series:'S02',title:'Sam\'s Box of Y',type:'Phonics book',cover:['sam','box'],newWords:['yarn','yogurt'],
+ focus:{label:'y sound',letter:'y',words:['yarn','yogurt','yellow','yum']},
+ pages:[['Sam has a box.',['sam','box']],['Sam sees yarn.',['yarn']],['Sam sees yogurt.',['yogurt']],['It is yellow!',['yogurt']],['Sam says, "Yum!"',['sam','yogurt']]],
+ quiz:[{q:'What does Sam have?',o:['A box','A bag','A bed'],a:0,s:'detail',p:1},{q:'What does Sam see first?',o:['Yarn','Yogurt','A yo-yo'],a:0,s:'seq',p:2},{q:'What does "yarn" mean?',w:'yarn',o:['long soft string for making clothes','a kind of yellow food','a small yellow bird'],a:0,s:'vocab',p:2},{q:'What color is the yogurt?',o:['Yellow','Red','Blue'],a:0,s:'detail',p:4},{q:'Yarn, yogurt, and yellow start with the same sound. What letter is it?',o:['y','w','j'],a:0,s:'main',p:2}]},
+{id:'sam-box-u',art:1,step:1,lv:'1-1',track:'phonics',ph:'P1',topic:'Me & My Family',region:'global',series:'S02',title:'Sam\'s Box of U',type:'Phonics book',cover:['sam','umbrella'],newWords:['umbrella'],
+ focus:{label:'short u sound',letter:'u',words:['umbrella','under','up']},
+ pages:[['Sam has a box.',['sam','box']],['Sam sees an umbrella.',['umbrella']],['Sam is under it.',['sam','umbrella']],['It goes up, up!',['umbrella']],['Come back, umbrella!',['sam','umbrella']]],
+ quiz:[{q:'What does Sam have?',o:['A box','A cup','A hat'],a:0,s:'detail',p:1},{q:'What does Sam see in the box?',o:['An umbrella','A bus','A bug'],a:0,s:'detail',p:2},{q:'What does "under" mean?',w:'under',o:['below something','on top of something','far away'],a:0,s:'vocab',p:3},{q:'Where does the umbrella go?',o:['Up','Down','In the box'],a:0,s:'detail',p:4},{q:'Umbrella, under, and up start with the same sound. What letter is it?',o:['u','a','o'],a:0,s:'main',p:2}]}
 ];
 /* 낱말 풀이: 학생이 낱말을 누르면 나오는 쉬운 영어 풀이. 풀이에 쓰는 낱말은 되도록 그 낱말보다 쉬워야 한다.
    과거형 등은 "(past of run)"처럼 원형을 함께 적는다. AI가 쓴 초안이며 사람 검수 전이다(2026-11-19). */
@@ -1854,7 +1888,16 @@ freezer:"a very cold box that makes ice",
 "leaf":"a flat green part of a plant",
 "kites":"more than one kite",
 "ducks":"more than one duck",
-"vest":"a top with no sleeves"
+"vest":"a top with no sleeves",
+"naps":"sleeps for a short time",
+"me":"the person who is talking",
+"say":"to speak words",
+"hello":"a word you say when you meet someone",
+"jam":"sweet fruit food you put on bread",
+"jet":"a fast plane",
+"juice":"a drink made from fruit",
+"yarn":"long soft string for making clothes",
+"yogurt":"a soft food made from milk"
 };
 
 /* 단계 진단용 글. 서재의 책과 겹치지 않는 새 글을 단계마다 하나씩 둔다. */

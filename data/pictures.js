@@ -206,6 +206,12 @@ gift:'<rect x="22" y="42" width="56" height="42" rx="3" fill="#F472B6"/><rect x=
 key:'<circle cx="32" cy="50" r="16" fill="#FACC15"/><circle cx="32" cy="50" r="6" fill="#FEF9C3"/><path d="M48 46h38v8H80v10h-8V54h-6v8h-8V54H48Z" fill="#FACC15"/>',
 vest:'<path d="M30 16 42 22Q50 34 58 22L70 16 82 32 76 86H24L18 32Z" fill="#2563EB"/><path d="M50 30V86" stroke="#1E3A8A" stroke-width="3"/><circle cx="56" cy="48" r="3" fill="#FDE047" stroke="none"/><circle cx="56" cy="64" r="3" fill="#FDE047" stroke="none"/>',
 /* 2단계 17묶음 그림 web(2026-11-28, 직접 그림) */
-web:'<circle cx="50" cy="50" r="36" fill="none" stroke="#64748B" stroke-width="2"/><circle cx="50" cy="50" r="24" fill="none" stroke="#64748B" stroke-width="2"/><circle cx="50" cy="50" r="12" fill="none" stroke="#64748B" stroke-width="2"/><path d="M50 12V88M12 50H88M23 23 77 77M77 23 23 77" stroke="#64748B" stroke-width="2"/>'
+web:'<circle cx="50" cy="50" r="36" fill="none" stroke="#64748B" stroke-width="2"/><circle cx="50" cy="50" r="24" fill="none" stroke="#64748B" stroke-width="2"/><circle cx="50" cy="50" r="12" fill="none" stroke="#64748B" stroke-width="2"/><path d="M50 12V88M12 50H88M23 23 77 77M77 23 23 77" stroke="#64748B" stroke-width="2"/>',
+/* 2단계 18묶음 그림(2026-11-28, 직접 그림) */
+jam:'<rect x="30" y="34" width="40" height="50" rx="6" fill="#DC2626"/><rect x="28" y="24" width="44" height="12" rx="3" fill="#F8FAFC"/><path d="M28 30h44" stroke="#EF4444" stroke-width="3"/><rect x="38" y="52" width="24" height="16" rx="3" fill="#FEE2E2"/>',
+jet:'<path d="M14 54 86 46 90 50 86 54Z" fill="#94A3B8"/><path d="M46 50 30 22H38L60 50Z" fill="#64748B"/><path d="M46 52 30 80H38L60 52Z" fill="#64748B"/><path d="M14 54 10 40H16L22 52Z" fill="#475569"/><circle cx="76" cy="50" r="2" fill="#E0F2FE" stroke="none"/>',
+juice:'<rect x="30" y="30" width="40" height="56" rx="4" fill="#FB923C"/><path d="M30 42h40" stroke="#FDBA74" stroke-width="3"/><circle cx="50" cy="62" r="10" fill="#FDE047"/><path d="M58 30 62 12h6" fill="none" stroke="#94A3B8" stroke-width="4"/>',
+yarn:'<circle cx="48" cy="54" r="28" fill="#A855F7"/><path d="M26 44q22-10 44 6M24 58q24-12 48 4M30 72q20-10 38-2" fill="none" stroke="#7E22CE" stroke-width="3"/><path d="M74 66q10 6 16 18" fill="none" stroke="#A855F7" stroke-width="4"/>',
+yogurt:'<path d="M28 36H72L66 84H34Z" fill="#F8FAFC"/><rect x="24" y="28" width="52" height="10" rx="3" fill="#FDE047"/><circle cx="50" cy="60" r="8" fill="#FDE047"/>'
 };
 return SP})();
