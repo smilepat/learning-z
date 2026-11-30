@@ -291,6 +291,9 @@ sled:'<path d="M14 56h66q10 0 10-10" fill="none" stroke="#475569" stroke-width="
 bokchoy:'<path d="M50 90q-14 0-16-30q-2-26 6-46q10 10 10 40q0-30 10-40q8 20 6 46q-2 30-16 30Z" fill="#22C55E"/><path d="M42 90q4-30 8-56M58 90q-4-30-8-56" stroke="#F0FDF4" stroke-width="7" stroke-linecap="round"/>',
 /* 2단계 34묶음 그림(2026-11-28, 직접 그림) */
 iron:'<path d="M14 70Q20 36 60 36h20q8 0 8 8v26Z" fill="#94A3B8"/><path d="M40 36q0-14 16-14h14q8 0 8 14" fill="none" stroke="#334155" stroke-width="7" stroke-linecap="round"/><rect x="14" y="70" width="74" height="8" rx="3" fill="#475569"/><path d="M30 86q4-6 0-12M46 86q4-6 0-12" stroke="#F97316" stroke-width="3" fill="none"/>',
-stove:'<rect x="12" y="40" width="76" height="50" rx="4" fill="#E2E8F0"/><rect x="12" y="30" width="76" height="12" rx="3" fill="#94A3B8"/><ellipse cx="32" cy="30" rx="12" ry="4" fill="#334155"/><ellipse cx="68" cy="30" rx="12" ry="4" fill="#334155"/><path d="M26 26q6-10 12 0M62 26q6-10 12 0" fill="none" stroke="#F97316" stroke-width="3"/><rect x="24" y="52" width="52" height="30" rx="3" fill="#CBD5E1"/>'
+stove:'<rect x="12" y="40" width="76" height="50" rx="4" fill="#E2E8F0"/><rect x="12" y="30" width="76" height="12" rx="3" fill="#94A3B8"/><ellipse cx="32" cy="30" rx="12" ry="4" fill="#334155"/><ellipse cx="68" cy="30" rx="12" ry="4" fill="#334155"/><path d="M26 26q6-10 12 0M62 26q6-10 12 0" fill="none" stroke="#F97316" stroke-width="3"/><rect x="24" y="52" width="52" height="30" rx="3" fill="#CBD5E1"/>',
+/* 2단계 35묶음 그림(2026-11-28, 직접 그림) */
+paper:'<rect x="20" y="14" width="60" height="72" rx="3" fill="#EF4444"/><path d="M50 30l6 12 13 2-9 9 2 13-12-6-12 6 2-13-9-9 13-2Z" fill="#FDE68A"/>',
+scissors:'<circle cx="30" cy="72" r="12" fill="none" stroke="#3B82F6" stroke-width="6"/><circle cx="70" cy="72" r="12" fill="none" stroke="#3B82F6" stroke-width="6"/><path d="M38 64 66 14M62 64 34 14" stroke="#94A3B8" stroke-width="6" stroke-linecap="round"/>'
 };
 return SP})();
