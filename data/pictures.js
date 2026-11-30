@@ -286,6 +286,8 @@ popcorn:'<path d="M28 44h44l-6 46H34Z" fill="#F8FAFC"/><path d="M34 44v46M46 44v
 lid:'<ellipse cx="50" cy="62" rx="38" ry="12" fill="#94A3B8"/><path d="M14 60q36-30 72 0" fill="#CBD5E1"/><rect x="42" y="32" width="16" height="10" rx="4" fill="#475569"/>',
 coat:'<path d="M32 12 50 22 68 12 88 28 82 50 74 44V90H26V44L18 50 12 28Z" fill="#B91C1C"/><path d="M50 22v68" stroke="#7F1D1D" stroke-width="3"/><circle cx="44" cy="40" r="2.5" fill="#FDE68A" stroke="none"/><circle cx="44" cy="56" r="2.5" fill="#FDE68A" stroke="none"/><circle cx="44" cy="72" r="2.5" fill="#FDE68A" stroke="none"/>',
 /* 2단계 32묶음 그림(2026-11-28, 직접 그림) */
-sled:'<path d="M14 56h66q10 0 10-10" fill="none" stroke="#475569" stroke-width="5" stroke-linecap="round"/><rect x="20" y="36" width="56" height="12" rx="4" fill="#DC2626"/><path d="M28 48v8M66 48v8" stroke="#475569" stroke-width="5"/><path d="M14 56q-6 0-6-8" fill="none" stroke="#475569" stroke-width="5" stroke-linecap="round"/>'
+sled:'<path d="M14 56h66q10 0 10-10" fill="none" stroke="#475569" stroke-width="5" stroke-linecap="round"/><rect x="20" y="36" width="56" height="12" rx="4" fill="#DC2626"/><path d="M28 48v8M66 48v8" stroke="#475569" stroke-width="5"/><path d="M14 56q-6 0-6-8" fill="none" stroke="#475569" stroke-width="5" stroke-linecap="round"/>',
+/* 2단계 33묶음 그림(2026-11-28, 직접 그림) */
+bokchoy:'<path d="M50 90q-14 0-16-30q-2-26 6-46q10 10 10 40q0-30 10-40q8 20 6 46q-2 30-16 30Z" fill="#22C55E"/><path d="M42 90q4-30 8-56M58 90q-4-30-8-56" stroke="#F0FDF4" stroke-width="7" stroke-linecap="round"/>'
 };
 return SP})();
