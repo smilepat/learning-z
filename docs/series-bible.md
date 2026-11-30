@@ -90,3 +90,4 @@
 - 2026-11-28 2단계 34묶음(1-4 9권): S01 1권(mo-out), 시리즈 밖 8권(아시아 2권: fish-sky, dumpling-bun). 파닉스 P2 1권(bug-rug: u).
 - 2026-11-28 2단계 35묶음(1-4 9권): S01 1권(tuk-waits), 시리즈 밖 8권(아시아 2권: red-paper, who-tea). 파닉스 P2 1권(ben-jet: e). 계획표의 S01 범위를 실제 쓰임(1-1~1-5)에 맞춰 고침. S01 지금까지 29권(계획 12권을 넘음).
 - 2026-11-28 2단계 36묶음(1-5 10권): S01 1권(tuk-kitten: 검은 새끼 고양이 등장), S02 1권(fat-rat: Sam, 단모음 a), 시리즈 밖 8권(아시아 2권: red-lychees, chopstick). 파닉스 P2 2권(fat-rat: a, six-pigs: i).
+- 2026-11-30 2단계 37묶음(1-5 9권): S02 2권(not-mop: Sam의 강아지, 단모음 o / hen-vet: Ted의 암탉, 단모음 e), S03 1권(lily-can), 시리즈 밖 6권(아시아 2권: grandpa-paints 수묵화, kick-feather 제기차기).
