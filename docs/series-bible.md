@@ -87,3 +87,4 @@
 - 2026-11-28 2단계 31묶음(1-4 10권): S01 1권(tuk-lost), 시리즈 밖 9권(아시아 2권: pink-tree, grandma-home). 파닉스 P2 2권(pop-pop: o, duck-mud: u).
 - 2026-11-28 2단계 32묶음(1-4 10권): S01 1권(mo-bird), 시리즈 밖 9권(아시아 2권: white-balls, big-bowl). 파닉스 P2 2권(red-sled: e, socks-box: o).
 - 2026-11-28 2단계 33묶음(1-4 10권): S01 1권(tuk-cake), 시리즈 밖 9권(아시아 2권: tea-eggs, grandma-garden). 파닉스 P2 1권(tom-dog: o). 참고: S01은 계획표에서 1-1~1-3이지만 1-4에도 이어서 씀(시범 tuk-bone, mo-moon과 같음).
+- 2026-11-28 2단계 34묶음(1-4 9권): S01 1권(mo-out), 시리즈 밖 8권(아시아 2권: fish-sky, dumpling-bun). 파닉스 P2 1권(bug-rug: u).
