@@ -288,6 +288,9 @@ coat:'<path d="M32 12 50 22 68 12 88 28 82 50 74 44V90H26V44L18 50 12 28Z" fill=
 /* 2단계 32묶음 그림(2026-11-28, 직접 그림) */
 sled:'<path d="M14 56h66q10 0 10-10" fill="none" stroke="#475569" stroke-width="5" stroke-linecap="round"/><rect x="20" y="36" width="56" height="12" rx="4" fill="#DC2626"/><path d="M28 48v8M66 48v8" stroke="#475569" stroke-width="5"/><path d="M14 56q-6 0-6-8" fill="none" stroke="#475569" stroke-width="5" stroke-linecap="round"/>',
 /* 2단계 33묶음 그림(2026-11-28, 직접 그림) */
-bokchoy:'<path d="M50 90q-14 0-16-30q-2-26 6-46q10 10 10 40q0-30 10-40q8 20 6 46q-2 30-16 30Z" fill="#22C55E"/><path d="M42 90q4-30 8-56M58 90q-4-30-8-56" stroke="#F0FDF4" stroke-width="7" stroke-linecap="round"/>'
+bokchoy:'<path d="M50 90q-14 0-16-30q-2-26 6-46q10 10 10 40q0-30 10-40q8 20 6 46q-2 30-16 30Z" fill="#22C55E"/><path d="M42 90q4-30 8-56M58 90q-4-30-8-56" stroke="#F0FDF4" stroke-width="7" stroke-linecap="round"/>',
+/* 2단계 34묶음 그림(2026-11-28, 직접 그림) */
+iron:'<path d="M14 70Q20 36 60 36h20q8 0 8 8v26Z" fill="#94A3B8"/><path d="M40 36q0-14 16-14h14q8 0 8 14" fill="none" stroke="#334155" stroke-width="7" stroke-linecap="round"/><rect x="14" y="70" width="74" height="8" rx="3" fill="#475569"/><path d="M30 86q4-6 0-12M46 86q4-6 0-12" stroke="#F97316" stroke-width="3" fill="none"/>',
+stove:'<rect x="12" y="40" width="76" height="50" rx="4" fill="#E2E8F0"/><rect x="12" y="30" width="76" height="12" rx="3" fill="#94A3B8"/><ellipse cx="32" cy="30" rx="12" ry="4" fill="#334155"/><ellipse cx="68" cy="30" rx="12" ry="4" fill="#334155"/><path d="M26 26q6-10 12 0M62 26q6-10 12 0" fill="none" stroke="#F97316" stroke-width="3"/><rect x="24" y="52" width="52" height="30" rx="3" fill="#CBD5E1"/>'
 };
 return SP})();
