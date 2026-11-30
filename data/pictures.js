@@ -294,6 +294,8 @@ iron:'<path d="M14 70Q20 36 60 36h20q8 0 8 8v26Z" fill="#94A3B8"/><path d="M40 3
 stove:'<rect x="12" y="40" width="76" height="50" rx="4" fill="#E2E8F0"/><rect x="12" y="30" width="76" height="12" rx="3" fill="#94A3B8"/><ellipse cx="32" cy="30" rx="12" ry="4" fill="#334155"/><ellipse cx="68" cy="30" rx="12" ry="4" fill="#334155"/><path d="M26 26q6-10 12 0M62 26q6-10 12 0" fill="none" stroke="#F97316" stroke-width="3"/><rect x="24" y="52" width="52" height="30" rx="3" fill="#CBD5E1"/>',
 /* 2단계 35묶음 그림(2026-11-28, 직접 그림) */
 paper:'<rect x="20" y="14" width="60" height="72" rx="3" fill="#EF4444"/><path d="M50 30l6 12 13 2-9 9 2 13-12-6-12 6 2-13-9-9 13-2Z" fill="#FDE68A"/>',
-scissors:'<circle cx="30" cy="72" r="12" fill="none" stroke="#3B82F6" stroke-width="6"/><circle cx="70" cy="72" r="12" fill="none" stroke="#3B82F6" stroke-width="6"/><path d="M38 64 66 14M62 64 34 14" stroke="#94A3B8" stroke-width="6" stroke-linecap="round"/>'
+scissors:'<circle cx="30" cy="72" r="12" fill="none" stroke="#3B82F6" stroke-width="6"/><circle cx="70" cy="72" r="12" fill="none" stroke="#3B82F6" stroke-width="6"/><path d="M38 64 66 14M62 64 34 14" stroke="#94A3B8" stroke-width="6" stroke-linecap="round"/>',
+/* 2단계 36묶음 그림(2026-11-28, 직접 그림) */
+kitten:'<circle cx="34" cy="34" r="0"/><path d="M30 30 26 12 42 24ZM70 30 74 12 58 24Z" fill="#FDBA74"/><circle cx="50" cy="38" r="20" fill="#FDBA74"/><ellipse cx="52" cy="70" rx="22" ry="16" fill="#FDBA74"/><circle cx="43" cy="36" r="3" fill="#334155" stroke="none"/><circle cx="57" cy="36" r="3" fill="#334155" stroke="none"/><path d="M47 44q3 3 6 0" fill="none" stroke="#334155" stroke-width="2"/><path d="M74 72q14-4 10-18" fill="none" stroke="#FDBA74" stroke-width="6" stroke-linecap="round"/>'
 };
 return SP})();
