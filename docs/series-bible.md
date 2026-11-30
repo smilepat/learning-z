@@ -6,7 +6,7 @@
 
 | ID | 시리즈 (가칭) | 레벨 | 갈래 | 소재 | 시범 권수 |
 |---|---|---|---|---|---|
-| S01 | Tuk and Mo | 1-1 ~ 1-3 | listen, pattern | 세계 공통 | 12 |
+| S01 | Tuk and Mo | 1-1 ~ 1-5 | listen, pattern | 세계 공통 | 12 |
 | S02 | Sam's Sound Box | 1-1 ~ 2-5 | phonics (P1~P5) | 세계 공통 | 15 |
 | S03 | Lily's Day | 1-3 ~ 1-5 | pattern | 세계 공통 | 12 |
 | S04 | Amy's Street | 1-4 ~ 2-3 | pattern, story | 아시아 | 15 |
@@ -88,3 +88,4 @@
 - 2026-11-28 2단계 32묶음(1-4 10권): S01 1권(mo-bird), 시리즈 밖 9권(아시아 2권: white-balls, big-bowl). 파닉스 P2 2권(red-sled: e, socks-box: o).
 - 2026-11-28 2단계 33묶음(1-4 10권): S01 1권(tuk-cake), 시리즈 밖 9권(아시아 2권: tea-eggs, grandma-garden). 파닉스 P2 1권(tom-dog: o). 참고: S01은 계획표에서 1-1~1-3이지만 1-4에도 이어서 씀(시범 tuk-bone, mo-moon과 같음).
 - 2026-11-28 2단계 34묶음(1-4 9권): S01 1권(mo-out), 시리즈 밖 8권(아시아 2권: fish-sky, dumpling-bun). 파닉스 P2 1권(bug-rug: u).
+- 2026-11-28 2단계 35묶음(1-4 9권): S01 1권(tuk-waits), 시리즈 밖 8권(아시아 2권: red-paper, who-tea). 파닉스 P2 1권(ben-jet: e). 계획표의 S01 범위를 실제 쓰임(1-1~1-5)에 맞춰 고침. S01 지금까지 29권(계획 12권을 넘음).
