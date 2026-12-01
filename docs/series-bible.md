@@ -92,3 +92,4 @@
 - 2026-11-28 2단계 36묶음(1-5 10권): S01 1권(tuk-kitten: 검은 새끼 고양이 등장), S02 1권(fat-rat: Sam, 단모음 a), 시리즈 밖 8권(아시아 2권: red-lychees, chopstick). 파닉스 P2 2권(fat-rat: a, six-pigs: i).
 - 2026-11-30 2단계 37묶음(1-5 9권): S02 2권(not-mop: Sam의 강아지, 단모음 o / hen-vet: Ted의 암탉, 단모음 e), S03 1권(lily-can), 시리즈 밖 6권(아시아 2권: grandpa-paints 수묵화, kick-feather 제기차기).
 - 2026-12-01 2단계 38묶음(1-5 9권): S02 1권(pam-net: Pam·Ted, 단모음 e), S03 1권(lily-shop: Lily와 아빠), 시리즈 밖 7권(아시아 2권: mooncake-in 월병 소, grandpa-chess 공원 장기; 파닉스 bob-jog 단모음 o).
+- 2026-12-01 2단계 39묶음(1-5 9권): S02 1권(pam-map: Sam·Pam·아빠, 단모음 a), 시리즈 밖 8권(아시아 2권: look-fruit 열대 과일, baby-one 첫돌 물건 잡기; 파닉스 kit-hit 단모음 i).
