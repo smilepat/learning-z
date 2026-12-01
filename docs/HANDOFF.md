@@ -1,7 +1,8 @@
 # learning-z 인수인계 문서 (HANDOFF)
 
 > 작성 2026-11-18, 갱신 2026-12-01(40묶음) · 대상: 새 작업 창, 다른 PC에서 이어 받는 사람
-> 새 세션 시작 명령: **"docs/HANDOFF.md와 STATUS.md 읽고 이어서 진행해줘"**
+> 새 세션 시작 명령: **"docs/PROJECT-INSTRUCTIONS.md, docs/HANDOFF.md 0-2절, STATUS.md 읽고 41묶음부터 이어서 진행해줘"**
+> 새 프로젝트 창의 작업 방법(시작 순서, 함수 불러오기, 한 묶음 순서, 알려진 문제): `docs/PROJECT-INSTRUCTIONS.md`
 
 ---
 
@@ -73,7 +74,7 @@
 - 문화: 사실 확인(예: 물고기 연은 일본 어린이날, 쭝쯔는 잎을 벗기고 먹음, 달토끼는 한국·일본은 떡, 중국은 약).
 
 **작업 도구와 기록 위치**
-- 작업 함수 모음(REPL용): readstep-art `tools/pipeline-a.js`, `tools/pipeline-b.js`. 새 작업 창에서는 불러온 뒤 `SESS`를 그 창의 세션 폴더로 바꾼다(파일 올리기는 자기 세션 폴더 안의 파일만 허용). 기록 날짜는 `TODAY_D`(37묶음부터)
+- 작업 함수 모음(REPL용): readstep-art `tools/pipeline-a.js`, `tools/pipeline-b.js`, `tools/pipeline-c.js`(대조·사전 검사·검색·세션 준비), 검수 지시문 틀 `tools/review-prompt.md`. 새 작업 창에서는 불러온 뒤 `SESS`를 그 창의 세션 폴더로 바꾼다(파일 올리기는 자기 세션 폴더 안의 파일만 허용). 기록 날짜는 `TODAY_D`(37묶음부터)
 - 묶음을 시작하기 전에 같은 주제·같은 문형의 기존 책이 다른 레벨에 있는지 제목과 본문으로 찾는다(37묶음에서 4권이 겹쳐 교체)
 - 본문이 큰따옴표로 시작하면 검수 시트에서 따옴표가 잘린다. `Ted says, "..."`처럼 말한 사람을 앞에 쓴다
 - 묶음별 검수 입력 자료: readstep-art `review/ai-review-inputs/review-b16.json` ~ `review-b40.json`(37묶음은 바꾼 1권 재검수 `review-b37b.json` 포함), 검수 규칙 `review-rules.md`
@@ -89,7 +90,7 @@
 - 시리즈 S01(Tuk and Mo)은 계획 12권을 넘어 29권. 계획표 범위를 1-1~1-5로 고침.
 - 레포 공개 범위(사용자는 비공개 희망, GitHub Pages 무료 요금제 때문에 공개 중) 미결.
 
-**다음에 이어서 할 일**: 41묶음(레벨 2-1)부터. 새 세션 시작 명령: "docs/HANDOFF.md 0-2절 읽고 41묶음부터 이어서 진행해줘"
+**다음에 이어서 할 일**: 41묶음(레벨 2-1)부터. 작업 방법은 `docs/PROJECT-INSTRUCTIONS.md`. 새 세션 시작 명령: "docs/HANDOFF.md 0-2절 읽고 41묶음부터 이어서 진행해줘"
 
 ---
 
