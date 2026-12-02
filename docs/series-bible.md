@@ -94,3 +94,4 @@
 - 2026-12-01 2단계 38묶음(1-5 9권): S02 1권(pam-net: Pam·Ted, 단모음 e), S03 1권(lily-shop: Lily와 아빠), 시리즈 밖 7권(아시아 2권: mooncake-in 월병 소, grandpa-chess 공원 장기; 파닉스 bob-jog 단모음 o).
 - 2026-12-01 2단계 39묶음(1-5 9권): S02 1권(pam-map: Sam·Pam·아빠, 단모음 a), 시리즈 밖 8권(아시아 2권: look-fruit 열대 과일, baby-one 첫돌 물건 잡기; 파닉스 kit-hit 단모음 i).
 - 2026-12-01 2단계 40묶음(1-5 9권): S01 1권(tuk-storm), S03 1권(lily-baby), 시리즈 밖 7권(아시아 2권: lotus-pond 연꽃 연못, rice-be 쌀 음식; 파닉스 cub-nut 단모음 u, box-rocks 단모음 o). 레벨 1-5 66권 완료.
+- 2026-12-01 2단계 41묶음(2-1 9권): S02 2권(time-to-hide: i_e 숨바꼭질, ted-late: a_e), S04 1권(amy-shadow: 동네 그림자극, Amy와 할머니, 나라 밝히지 않음), S05 1권(leo-sun-up: 산 계단을 올라 해돋이, 나라 밝히지 않음), S06 1권(paper-from), 시리즈 밖 4권(정보글 penguin-dads, camel-hump, your-bones; 이야기 broken-bowl: Kate).
