@@ -330,6 +330,8 @@ butterfly:'<path d="M50 30v44" stroke="#334155" stroke-width="5"/><path d="M48 4
 /* 2단계 48묶음 그림(2026-12-05, 직접 그림) */
 rake:'<path d="M62 8 36 70" stroke="#92400E" stroke-width="5"/><path d="M20 66l34 14" stroke="#64748B" stroke-width="6"/><path d="M22 67l-4 14M30 70l-4 14M38 73l-4 14M46 76l-4 14M54 79l-4 13" stroke="#64748B" stroke-width="3"/>',
 snake:'<path d="M14 74q14-20 30-4t30-4q14-12 6-26q-6-10-18-6" fill="none" stroke="#334155" stroke-width="14" stroke-linecap="round"/><path d="M14 74q14-20 30-4t30-4q14-12 6-26q-6-10-18-6" fill="none" stroke="#22C55E" stroke-width="9" stroke-linecap="round"/><circle cx="60" cy="34" r="9" fill="#22C55E"/><circle cx="57" cy="31" r="1.8" fill="#1E293B" stroke="none"/><path d="M51 36l-8 2M43 38l-3-3M43 38l-3 3" stroke="#DC2626" stroke-width="2"/>',
-fire:'<path d="M50 90C26 90 18 70 26 52C30 62 36 62 36 56C36 40 46 30 50 12C58 30 72 40 72 58C72 62 76 64 80 54C86 72 76 90 50 90Z" fill="#F97316"/><path d="M50 88C38 88 34 78 40 68C42 74 46 74 46 70C46 62 50 56 52 48C58 58 64 64 62 74C60 84 56 88 50 88Z" fill="#FACC15"/>'
+fire:'<path d="M50 90C26 90 18 70 26 52C30 62 36 62 36 56C36 40 46 30 50 12C58 30 72 40 72 58C72 62 76 64 80 54C86 72 76 90 50 90Z" fill="#F97316"/><path d="M50 88C38 88 34 78 40 68C42 74 46 74 46 70C46 62 50 56 52 48C58 58 64 64 62 74C60 84 56 88 50 88Z" fill="#FACC15"/>',
+/* 2단계 49묶음 그림(2026-12-06, 직접 그림) */
+volcano:'<path d="M8 90 36 34h28l28 56Z" fill="#92400E"/><path d="M36 34h28l-6 12-8-4-8 6-6-4Z" fill="#F97316"/><path d="M44 40l-6 22 8-6 4 14 4-16 6 8-4-22Z" fill="#F97316"/><path d="M40 26q-8-8 0-14q6-6 14-2q8-6 14 2q6 8-4 14Z" fill="#94A3B8"/>'
 };
 return SP})();
