@@ -340,6 +340,9 @@ polarbear:'<circle cx="28" cy="34" r="8" fill="#F8FAFC"/><path d="M28 72v16M44 7
 /* 2단계 51묶음 그림(2026-12-06, 직접 그림) */
 shark:'<path d="M8 58q20-20 52-18l10-20 6 22q12 4 18 14l-10 4 8 12q-14-4-22-4Q28 70 8 58Z" fill="#64748B"/><path d="M14 60q24 8 50 6" fill="none" stroke="#E2E8F0" stroke-width="4"/><circle cx="24" cy="54" r="2.5" fill="#1E293B" stroke="none"/><path d="M14 62l4-3 3 3 3-3 3 3" fill="none" stroke="#F8FAFC" stroke-width="1.5"/>',
 /* 2단계 52묶음 그림(2026-12-06, 직접 그림) */
-tomato:'<circle cx="50" cy="58" r="30" fill="#EF4444"/><path d="M50 30l-6-8M50 30l8-6M50 30l-12 2M50 30l12 2M50 30v-12" stroke="#16A34A" stroke-width="4"/><ellipse cx="40" cy="50" rx="6" ry="4" fill="#FCA5A5" stroke="none"/>'
+tomato:'<circle cx="50" cy="58" r="30" fill="#EF4444"/><path d="M50 30l-6-8M50 30l8-6M50 30l-12 2M50 30l12 2M50 30v-12" stroke="#16A34A" stroke-width="4"/><ellipse cx="40" cy="50" rx="6" ry="4" fill="#FCA5A5" stroke="none"/>',
+/* 2단계 53묶음 그림(2026-12-06, 직접 그림) */
+ladybug:'<path d="M50 24v-8M44 18l-6-6M56 18l6-6" stroke="#1E293B" stroke-width="3"/><circle cx="50" cy="30" r="10" fill="#1E293B"/><ellipse cx="50" cy="60" rx="30" ry="28" fill="#EF4444"/><path d="M50 32v56" stroke="#1E293B" stroke-width="3"/><circle cx="37" cy="50" r="5" fill="#1E293B" stroke="none"/><circle cx="63" cy="50" r="5" fill="#1E293B" stroke="none"/><circle cx="36" cy="70" r="5" fill="#1E293B" stroke="none"/><circle cx="64" cy="70" r="5" fill="#1E293B" stroke="none"/>',
+cactus:'<rect x="28" y="80" width="44" height="14" rx="3" fill="#C2410C"/><path d="M42 80V22a8 8 0 0 1 16 0v58Z" fill="#22C55E"/><path d="M42 56H30a6 6 0 0 1-6-6V38a5 5 0 0 1 10 0v8h8Z" fill="#22C55E"/><path d="M58 48h10v-12a5 5 0 0 1 10 0v14a6 6 0 0 1-6 6H58Z" fill="#22C55E"/><path d="M48 30l-3-2M52 40l3-2M48 52l-3-2M52 64l3-2" stroke="#14532D" stroke-width="2"/><circle cx="50" cy="12" r="5" fill="#F472B6"/>'
 };
 return SP})();
