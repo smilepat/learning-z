@@ -338,6 +338,8 @@ hamster:'<ellipse cx="50" cy="60" rx="32" ry="24" fill="#F59E0B"/><ellipse cx="5
 lightning:'<path d="M20 40q-12 0-12-12t14-12q4-12 18-10q10-8 22 0q16-2 18 12q12 2 10 14q0 8-10 8Z" fill="#94A3B8"/><path d="M52 40 38 66h12l-8 28 22-34H52l8-20Z" fill="#FACC15"/>',
 polarbear:'<circle cx="28" cy="34" r="8" fill="#F8FAFC"/><path d="M28 72v16M44 74v14M62 74v14M76 70v18" stroke="#334155" stroke-width="12" stroke-linecap="round"/><path d="M28 72v16M44 74v14M62 74v14M76 70v18" stroke="#F8FAFC" stroke-width="7" stroke-linecap="round"/><ellipse cx="56" cy="62" rx="34" ry="18" fill="#F8FAFC"/><ellipse cx="26" cy="46" rx="16" ry="13" fill="#F8FAFC"/><circle cx="12" cy="48" r="3" fill="#1E293B" stroke="none"/><circle cx="22" cy="42" r="2" fill="#1E293B" stroke="none"/>',
 /* 2단계 51묶음 그림(2026-12-06, 직접 그림) */
-shark:'<path d="M8 58q20-20 52-18l10-20 6 22q12 4 18 14l-10 4 8 12q-14-4-22-4Q28 70 8 58Z" fill="#64748B"/><path d="M14 60q24 8 50 6" fill="none" stroke="#E2E8F0" stroke-width="4"/><circle cx="24" cy="54" r="2.5" fill="#1E293B" stroke="none"/><path d="M14 62l4-3 3 3 3-3 3 3" fill="none" stroke="#F8FAFC" stroke-width="1.5"/>'
+shark:'<path d="M8 58q20-20 52-18l10-20 6 22q12 4 18 14l-10 4 8 12q-14-4-22-4Q28 70 8 58Z" fill="#64748B"/><path d="M14 60q24 8 50 6" fill="none" stroke="#E2E8F0" stroke-width="4"/><circle cx="24" cy="54" r="2.5" fill="#1E293B" stroke="none"/><path d="M14 62l4-3 3 3 3-3 3 3" fill="none" stroke="#F8FAFC" stroke-width="1.5"/>',
+/* 2단계 52묶음 그림(2026-12-06, 직접 그림) */
+tomato:'<circle cx="50" cy="58" r="30" fill="#EF4444"/><path d="M50 30l-6-8M50 30l8-6M50 30l-12 2M50 30l12 2M50 30v-12" stroke="#16A34A" stroke-width="4"/><ellipse cx="40" cy="50" rx="6" ry="4" fill="#FCA5A5" stroke="none"/>'
 };
 return SP})();
