@@ -110,3 +110,4 @@
 - 2026-12-06 2단계 54묶음(2-2 8권): S02 3권(joke-box: o_e 장난 상자, Sam·Pam·아빠 / gate-pup(Is the Pup Safe?): a_e 열린 대문으로 나간 강아지, Ted가 데리고 있음 / rice-time: i_e 저녁 밥, Ted 초대), S05 1권(leo-go: 할아버지에게 바둑 배우기), S06 1권(dog-tails), 시리즈 밖 3권(정보글 sea-stars, how-hear; 이야기 library-book: Max와 엄마). 레벨 2-2 78권 완료.
 - 2026-12-06 55묶음: S02 Sam·Pam·아빠 연못가 캠핑(camp-pond), Ted와 병아리 Chip(ted-chick), S05 Leo와 할아버지 겨울 등불 축제(나라 이름 없음, 과거형), S04 Amy와 할머니가 과일 가게 Mr. Ray에게 지갑 돌려줌, S06 Ella와 엄마 나침반(현재형, 마지막 쪽 Now I know 유지)
 - 2026-12-06 56묶음: S02 Ted와 아빠 공 받기(ted-catch), Pam과 Sam이 나방을 풀숲으로 옮김(pam-moth), S05 Leo와 할아버지 첫 썰매(나라 이름 없음, 과거형), S04 Amy 학교 북 공연과 할머니
+- 2026-12-06 57묶음: S02 Sam과 아빠 팬케이크(sam-whisk, 뜨거운 팬은 아빠), Pam의 빨간 깃발(pam-flag), S05 Leo와 할아버지 폭풍 밤 손 그림자(나라 이름 없음, 과거형, 촛불은 할아버지가 켜고 끔), S04 Amy와 할머니 종이배, Ben과 강아지 Coco(비시리즈)
